@@ -42,13 +42,13 @@
           },
           {
             "label": "COMEX黄金",
-            "value": "$3,809.50",
-            "change": "+4.62%",
+            "value": "$3,820.10",
+            "change": "+4.91%",
             "direction": "up",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-            "numeric": 3809.5
+            "numeric": 3820.1
           }
         ],
         "interview": {
@@ -442,52 +442,52 @@
       },
       "commodities": {
         "title": "本周商品市场",
-        "commentary": "本周黄金变化+4.62%、Brent原油变化+0.48%。能源看供给与通胀，黄金看实际利率、美元和避险需求。",
+        "commentary": "本周黄金变化+4.91%、Brent原油变化−0.38%。能源看供给与通胀，黄金看实际利率、美元和避险需求。",
         "watch": "能源供给、地缘风险、实际利率、美元和交易所结算价。",
         "metrics": [
           {
             "label": "COMEX黄金",
-            "value": "$3,809.50",
-            "change": "+4.62%",
+            "value": "$3,820.10",
+            "change": "+4.91%",
             "direction": "up",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-            "numeric": 3809.5
+            "numeric": 3820.1
           },
           {
             "label": "COMEX白银",
-            "value": "$46.325",
-            "change": "+6.78%",
+            "value": "$46.500",
+            "change": "+7.18%",
             "direction": "up",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-            "numeric": 46.325
+            "numeric": 46.5
           },
           {
             "label": "Brent原油",
-            "value": "$91.65",
-            "change": "+0.48%",
-            "direction": "up",
+            "value": "$90.86",
+            "change": "−0.38%",
+            "direction": "down",
             "note": "自动报价首尾比较",
             "source": "东方财富 / ICE",
             "sourceUrl": "https://www.ice.com/products/219/Brent-Crude-Futures",
-            "numeric": 91.65
+            "numeric": 90.86
           },
           {
             "label": "WTI原油",
-            "value": "$83.23",
-            "change": "+0.25%",
+            "value": "$83.07",
+            "change": "+0.06%",
             "direction": "up",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.html",
-            "numeric": 83.23
+            "numeric": 83.07
           }
         ],
         "interview": {
-          "short": "本周黄金价格变化+4.62%。商品与债市最重要的联系是通胀预期：能源上涨可能推高名义收益率并延后宽松，黄金则同时受实际利率、美元和避险需求影响，所以油价与金价并不一定同向。",
+          "short": "本周黄金价格变化+4.91%。商品与债市最重要的联系是通胀预期：能源上涨可能推高名义收益率并延后宽松，黄金则同时受实际利率、美元和避险需求影响，所以油价与金价并不一定同向。",
           "logic": [
             {
               "label": "能源",
@@ -581,13 +581,13 @@
           },
           {
             "label": "COMEX黄金",
-            "value": "$3,809.50",
-            "change": "+3.43%",
+            "value": "$3,820.10",
+            "change": "+3.72%",
             "direction": "up",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-            "numeric": 3809.5
+            "numeric": 3820.1
           }
         ],
         "interview": {
@@ -981,52 +981,52 @@
       },
       "commodities": {
         "title": "本月商品市场",
-        "commentary": "本月黄金变化+3.43%、Brent原油变化−0.45%。能源看供给与通胀，黄金看实际利率、美元和避险需求。",
+        "commentary": "本月黄金变化+3.72%、Brent原油变化−1.30%。能源看供给与通胀，黄金看实际利率、美元和避险需求。",
         "watch": "能源供给、地缘风险、实际利率、美元和交易所结算价。",
         "metrics": [
           {
             "label": "COMEX黄金",
-            "value": "$3,809.50",
-            "change": "+3.43%",
+            "value": "$3,820.10",
+            "change": "+3.72%",
             "direction": "up",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-            "numeric": 3809.5
+            "numeric": 3820.1
           },
           {
             "label": "COMEX白银",
-            "value": "$46.325",
-            "change": "+4.30%",
+            "value": "$46.500",
+            "change": "+4.69%",
             "direction": "up",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-            "numeric": 46.325
+            "numeric": 46.5
           },
           {
             "label": "Brent原油",
-            "value": "$91.65",
-            "change": "−0.45%",
+            "value": "$90.86",
+            "change": "−1.30%",
             "direction": "down",
             "note": "自动报价首尾比较",
             "source": "东方财富 / ICE",
             "sourceUrl": "https://www.ice.com/products/219/Brent-Crude-Futures",
-            "numeric": 91.65
+            "numeric": 90.86
           },
           {
             "label": "WTI原油",
-            "value": "$83.23",
-            "change": "−0.55%",
+            "value": "$83.07",
+            "change": "−0.74%",
             "direction": "down",
             "note": "自动报价首尾比较",
             "source": "东方财富 / CME",
             "sourceUrl": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.html",
-            "numeric": 83.23
+            "numeric": 83.07
           }
         ],
         "interview": {
-          "short": "本月黄金价格变化+3.43%。商品与债市最重要的联系是通胀预期：能源上涨可能推高名义收益率并延后宽松，黄金则同时受实际利率、美元和避险需求影响，所以油价与金价并不一定同向。",
+          "short": "本月黄金价格变化+3.72%。商品与债市最重要的联系是通胀预期：能源上涨可能推高名义收益率并延后宽松，黄金则同时受实际利率、美元和避险需求影响，所以油价与金价并不一定同向。",
           "logic": [
             {
               "label": "能源",
