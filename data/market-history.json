@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:33:51Z",
+  "generatedAt": "2026-12-08T08:34:54Z",
   "days": [
     {
       "date": "2026-12-07",
@@ -33,12 +33,12 @@
         "turnover_yi": null,
         "top": {
           "name": "艾录转债",
-          "pct": 8.862,
+          "pct": 8.86,
           "price": 134.8
         },
         "bottom": {
           "name": "科博转债",
-          "pct": -3.856,
+          "pct": -3.86,
           "price": 154.262
         }
       },
@@ -50,22 +50,22 @@
       },
       "commodities": {
         "silver": {
-          "price": 45.98,
-          "pct": 2.04
+          "price": 45.865,
+          "pct": 1.78
         },
         "gold": {
-          "price": 3807.2,
-          "pct": 0.59
+          "price": 3804.5,
+          "pct": 0.52
         },
         "wti": {
-          "price": 81.1,
-          "pct": -0.6
+          "price": 82.25,
+          "pct": 0.81
         },
         "brent": {
-          "price": 89.49,
-          "pct": -0.44
+          "price": 90.61,
+          "pct": 0.8
         },
-        "quote_time": "2026-12-08T10:33+08:00"
+        "quote_time": "2026-12-08T16:34+08:00"
       }
     },
     {
