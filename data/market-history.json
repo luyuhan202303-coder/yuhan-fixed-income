@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:18:02Z",
+  "generatedAt": "2026-12-15T17:02:04Z",
   "days": [
     {
       "date": "2026-12-15",
@@ -50,22 +50,22 @@
       },
       "commodities": {
         "silver": {
-          "price": 43.005,
-          "pct": 2.1
+          "price": 43.155,
+          "pct": 2.46
         },
         "gold": {
-          "price": 3729.6,
-          "pct": 1.08
+          "price": 3721.4,
+          "pct": 0.86
         },
         "wti": {
-          "price": 76.92,
-          "pct": -0.77
+          "price": 75.87,
+          "pct": -2.13
         },
         "brent": {
-          "price": 83.76,
-          "pct": -1.2
+          "price": 82.87,
+          "pct": -2.25
         },
-        "quote_time": "2026-12-15T18:18+08:00"
+        "quote_time": "2026-12-16T01:02+08:00"
       }
     },
     {

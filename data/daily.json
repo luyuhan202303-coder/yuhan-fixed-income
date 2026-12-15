@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:18:02Z",
+  "generatedAt": "2026-12-15T17:02:04Z",
   "days": [
     {
       "date": "2026-12-15",
@@ -43,13 +43,13 @@
             },
             {
               "label": "COMEX黄金",
-              "value": "$3,729.60",
-              "change": "+1.08%",
+              "value": "$3,721.40",
+              "change": "+0.86%",
               "direction": "up",
               "note": "自动抓取时点报价，非官方结算价",
               "source": "东方财富 / CME",
               "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-              "numeric": 3729.6
+              "numeric": 3721.4
             }
           ],
           "sources": [
@@ -448,48 +448,48 @@
         },
         "commodities": {
           "title": "商品市场",
-          "commentary": "自动抓取时点显示，COMEX黄金+1.08%、Brent原油−1.20%。能源主要通过通胀预期影响债市，黄金则同时受实际利率、美元和避险需求驱动。",
+          "commentary": "自动抓取时点显示，COMEX黄金+0.86%、Brent原油−2.25%。能源主要通过通胀预期影响债市，黄金则同时受实际利率、美元和避险需求驱动。",
           "watch": "原油供给与地缘风险、实际利率、美元和交易所结算价。",
           "metrics": [
             {
               "label": "COMEX黄金",
-              "value": "$3,729.60",
-              "change": "+1.08%",
+              "value": "$3,721.40",
+              "change": "+0.86%",
               "direction": "up",
               "note": "自动抓取时点报价，非官方结算价",
               "source": "东方财富 / CME",
               "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-              "numeric": 3729.6
+              "numeric": 3721.4
             },
             {
               "label": "COMEX白银",
-              "value": "$43.005",
-              "change": "+2.10%",
+              "value": "$43.155",
+              "change": "+2.46%",
               "direction": "up",
               "note": "自动抓取时点报价，非官方结算价",
               "source": "东方财富 / CME",
               "sourceUrl": "https://www.cmegroup.com/markets/metals/precious/gold.html",
-              "numeric": 43.005
+              "numeric": 43.155
             },
             {
               "label": "Brent原油",
-              "value": "$83.76",
-              "change": "−1.20%",
+              "value": "$82.87",
+              "change": "−2.25%",
               "direction": "down",
               "note": "当月连续合约自动报价",
               "source": "东方财富 / ICE",
               "sourceUrl": "https://www.ice.com/products/219/Brent-Crude-Futures",
-              "numeric": 83.76
+              "numeric": 82.87
             },
             {
               "label": "WTI原油",
-              "value": "$76.92",
-              "change": "−0.77%",
+              "value": "$75.87",
+              "change": "−2.13%",
               "direction": "down",
               "note": "NYMEX当月连续合约自动报价",
               "source": "东方财富 / CME",
               "sourceUrl": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.html",
-              "numeric": 76.92
+              "numeric": 75.87
             }
           ],
           "sources": [
