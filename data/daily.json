@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:13:50Z",
+  "generatedAt": "2026-12-25T03:22:27Z",
   "days": [
     {
       "date": "2026-12-24",
@@ -33,13 +33,13 @@
             },
             {
               "label": "10年期美债",
-              "value": "5.03%",
-              "change": "0.00 BP",
-              "direction": "flat",
-              "note": "美国财政部2026-12-23官方曲线",
+              "value": "5.04%",
+              "change": "+1.00 BP",
+              "direction": "down",
+              "note": "美国财政部2026-12-24官方曲线",
               "source": "U.S. Treasury",
               "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-              "numeric": 5.03
+              "numeric": 5.04
             },
             {
               "label": "COMEX黄金",
@@ -75,7 +75,7 @@
             }
           ],
           "interview": {
-            "short": "当日市场的核心是中外利率与风险资产表现并不完全同步。中国10年国债收益率变化+1.56 BP，美国10年期变化0.00 BP，中证转债指数变化−0.23%。因此回答面试问题时，我会先区分国内资金与基本面，再讨论海外通胀和政策，最后落到转债及商品的风险偏好。",
+            "short": "当日市场的核心是中外利率与风险资产表现并不完全同步。中国10年国债收益率变化+1.56 BP，美国10年期变化+1.00 BP，中证转债指数变化−0.23%。因此回答面试问题时，我会先区分国内资金与基本面，再讨论海外通胀和政策，最后落到转债及商品的风险偏好。",
             "logic": [
               {
                 "label": "国内债市",
@@ -307,7 +307,7 @@
               "note": "自动抓取时点涨幅居前，需结合正股和交易拥挤度",
               "source": "新浪财经 / 上交所",
               "sourceUrl": "https://bond.sse.com.cn/",
-              "numeric": 6.372
+              "numeric": 6.37
             },
             {
               "label": "最新领跌个券",
@@ -317,7 +317,7 @@
               "note": "自动抓取时点跌幅居前，关注条款和正股负反馈",
               "source": "新浪财经 / 上交所",
               "sourceUrl": "https://bond.sse.com.cn/",
-              "numeric": -12.858
+              "numeric": -12.86
             }
           ],
           "sources": [
@@ -362,48 +362,48 @@
         },
         "ust": {
           "title": "美国国债",
-          "commentary": "截至美国2026-12-23，10年期美债收益率较前值0.00 BP，债券价格整体震荡。2年期更敏感于政策路径，10年及30年还受到通胀、财政供给和期限溢价影响。",
+          "commentary": "截至美国2026-12-24，10年期美债收益率较前值+1.00 BP，债券价格整体震荡。2年期更敏感于政策路径，10年及30年还受到通胀、财政供给和期限溢价影响。",
           "watch": "美国通胀与就业数据、FOMC表态、财政供给以及2年—10年曲线变化。",
           "metrics": [
             {
               "label": "2年期美债",
-              "value": "4.86%",
-              "change": "0.00 BP",
-              "direction": "flat",
-              "note": "美国财政部2026-12-23官方曲线",
+              "value": "4.85%",
+              "change": "−1.00 BP",
+              "direction": "up",
+              "note": "美国财政部2026-12-24官方曲线",
               "source": "U.S. Treasury",
               "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-              "numeric": 4.86
+              "numeric": 4.85
             },
             {
               "label": "10年期美债",
-              "value": "5.03%",
-              "change": "0.00 BP",
-              "direction": "flat",
-              "note": "美国财政部2026-12-23官方曲线",
+              "value": "5.04%",
+              "change": "+1.00 BP",
+              "direction": "down",
+              "note": "美国财政部2026-12-24官方曲线",
               "source": "U.S. Treasury",
               "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-              "numeric": 5.03
+              "numeric": 5.04
             },
             {
               "label": "30年期美债",
-              "value": "5.42%",
-              "change": "0.00 BP",
-              "direction": "flat",
-              "note": "美国财政部2026-12-23官方曲线",
+              "value": "5.43%",
+              "change": "+1.00 BP",
+              "direction": "down",
+              "note": "美国财政部2026-12-24官方曲线",
               "source": "U.S. Treasury",
               "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-              "numeric": 5.42
+              "numeric": 5.43
             },
             {
               "label": "2s10s曲线",
-              "value": "17 BP",
+              "value": "19 BP",
               "change": "10年减2年",
               "direction": "flat",
               "note": "正值代表曲线为正斜率",
               "source": "U.S. Treasury",
               "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-              "numeric": 17.0
+              "numeric": 19.0
             }
           ],
           "sources": [
@@ -419,7 +419,7 @@
             }
           ],
           "interview": {
-            "short": "当日美国10年期国债收益率变化0.00 BP。短端主要反映联储政策路径，长端还包含增长、通胀、财政供给和期限溢价。若短端上行快于长端，通常表现为熊平；反之则可能熊陡。配置上需要确认通胀和期限溢价是否见顶。",
+            "short": "当日美国10年期国债收益率变化+1.00 BP。短端主要反映联储政策路径，长端还包含增长、通胀、财政供给和期限溢价。若短端上行快于长端，通常表现为熊平；反之则可能熊陡。配置上需要确认通胀和期限溢价是否见顶。",
             "logic": [
               {
                 "label": "政策路径",
