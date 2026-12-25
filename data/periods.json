@@ -1,34 +1,34 @@
 {
   "week": {
     "label": "本周",
-    "range": "12月21日—12月24日",
-    "asOf": "2026-12-24",
+    "range": "12月21日—12月25日",
+    "asOf": "2026-12-25",
     "verified": true,
     "markets": {
       "overview": {
         "title": "本周固收总览",
-        "commentary": "本周中国10年国债收益率变化+2.17 BP，美国10年期变化+2.00 BP，中证转债指数变化−1.75%。核心是区分国内资金与基本面、海外通胀与政策，以及风险偏好对转债和商品的影响。",
+        "commentary": "本周中国10年国债收益率变化+3.47 BP，美国10年期变化+2.00 BP，中证转债指数变化−3.12%。核心是区分国内资金与基本面、海外通胀与政策，以及风险偏好对转债和商品的影响。",
         "watch": "国内资金和政府债供给、美国通胀与政策路径、转债成交和商品风险溢价。",
         "metrics": [
           {
             "label": "中国10年国债",
-            "value": "1.5367%",
-            "change": "+2.17 BP",
+            "value": "1.5497%",
+            "change": "+3.47 BP",
             "direction": "down",
             "note": "本周首尾交易日比较",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 1.5367
+            "numeric": 1.5497
           },
           {
             "label": "中证转债指数",
-            "value": "417.92",
-            "change": "−1.75%",
+            "value": "412.09",
+            "change": "−3.12%",
             "direction": "down",
             "note": "本周首尾交易日比较",
             "source": "中证指数 / 东方财富",
             "sourceUrl": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000832",
-            "numeric": 417.92
+            "numeric": 412.09
           },
           {
             "label": "美国10年国债",
@@ -52,7 +52,7 @@
           }
         ],
         "interview": {
-          "short": "本周市场的核心是中外利率与风险资产表现并不完全同步。中国10年国债收益率变化+2.17 BP，美国10年期变化+2.00 BP，中证转债指数变化−1.75%。因此回答面试问题时，我会先区分国内资金与基本面，再讨论海外通胀和政策，最后落到转债及商品的风险偏好。",
+          "short": "本周市场的核心是中外利率与风险资产表现并不完全同步。中国10年国债收益率变化+3.47 BP，美国10年期变化+2.00 BP，中证转债指数变化−3.12%。因此回答面试问题时，我会先区分国内资金与基本面，再讨论海外通胀和政策，最后落到转债及商品的风险偏好。",
           "logic": [
             {
               "label": "国内债市",
@@ -98,28 +98,28 @@
       },
       "rates": {
         "title": "本周中国利率债",
-        "commentary": "本周10年国债收益率变化+2.17 BP、30年变化−2.21 BP，隔夜Shibor变化−6.70 BP。债市方向与资金面需要结合判断。",
+        "commentary": "本周10年国债收益率变化+3.47 BP、30年变化−0.88 BP，隔夜Shibor变化−6.70 BP。债市方向与资金面需要结合判断。",
         "watch": "公开市场操作、政府债发行、资金价格和超长端期限溢价。",
         "metrics": [
           {
             "label": "10年国债收益率",
-            "value": "1.5367%",
-            "change": "+2.17 BP",
+            "value": "1.5497%",
+            "change": "+3.47 BP",
             "direction": "down",
             "note": "首尾交易日比较",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 1.5367
+            "numeric": 1.5497
           },
           {
             "label": "30年国债收益率",
-            "value": "1.9480%",
-            "change": "−2.21 BP",
+            "value": "1.9613%",
+            "change": "−0.88 BP",
             "direction": "up",
             "note": "首尾交易日比较",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 1.948
+            "numeric": 1.9613
           },
           {
             "label": "隔夜 Shibor",
@@ -133,17 +133,17 @@
           },
           {
             "label": "30年—10年利差",
-            "value": "41.13 BP",
+            "value": "41.16 BP",
             "change": "最新曲线",
             "direction": "flat",
             "note": "衡量超长端相对10年期的期限补偿",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 41.13
+            "numeric": 41.16
           }
         ],
         "interview": {
-          "short": "本周中国10年国债收益率变化+2.17 BP。我的判断重点不只看涨跌，还要看资金价格和曲线形态：资金宽松会支撑短端，增长与供给预期影响长端。当前更适合结合绝对点位判断配置价值，而不是只根据单日方向追涨杀跌。",
+          "short": "本周中国10年国债收益率变化+3.47 BP。我的判断重点不只看涨跌，还要看资金价格和曲线形态：资金宽松会支撑短端，增长与供给预期影响长端。当前更适合结合绝对点位判断配置价值，而不是只根据单日方向追涨杀跌。",
           "logic": [
             {
               "label": "基本面",
@@ -184,48 +184,48 @@
       },
       "credit": {
         "title": "本周中国信用债",
-        "commentary": "本周AAA中票3年信用利差最新约51.9BP。低利差下应重视票息保护、主体筛选和流动性。",
+        "commentary": "本周AAA中票3年信用利差最新约50.2BP。低利差下应重视票息保护、主体筛选和流动性。",
         "watch": "信用利差、季末理财行为、净融资和弱主体负面事件。",
         "metrics": [
           {
             "label": "AAA中票1年利差",
-            "value": "40.1 BP",
+            "value": "39.2 BP",
             "change": "较同期限国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 40.08
+            "numeric": 39.23
           },
           {
             "label": "AAA中票3年利差",
-            "value": "51.9 BP",
+            "value": "50.2 BP",
             "change": "较同期限国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 51.92
+            "numeric": 50.17
           },
           {
             "label": "AAA中票5年利差",
-            "value": "45.5 BP",
+            "value": "44.3 BP",
             "change": "较同期限国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 45.54
+            "numeric": 44.31
           },
           {
             "label": "AAA银行债5年利差",
-            "value": "30.7 BP",
+            "value": "30.4 BP",
             "change": "较5年国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 30.73
+            "numeric": 30.44
           }
         ],
         "interview": {
@@ -270,52 +270,52 @@
       },
       "convertible": {
         "title": "本周可转债",
-        "commentary": "本周中证转债指数变化−1.75%，最新成交额654.6亿元。指数之外仍需观察领涨扩散、估值和条款。",
+        "commentary": "本周中证转债指数变化−3.12%，最新成交额573.4亿元。指数之外仍需观察领涨扩散、估值和条款。",
         "watch": "正股风格、成交额、转股溢价率和强赎密度。",
         "metrics": [
           {
             "label": "中证转债指数",
-            "value": "417.92",
-            "change": "−1.75%",
+            "value": "412.09",
+            "change": "−3.12%",
             "direction": "down",
             "note": "首尾交易日比较",
             "source": "中证指数 / 东方财富",
             "sourceUrl": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000832",
-            "numeric": 417.92
+            "numeric": 412.09
           },
           {
             "label": "最新成交额",
-            "value": "654.6亿元",
+            "value": "573.4亿元",
             "change": "指数口径",
             "direction": "flat",
             "note": "观察市场活跃度",
             "source": "腾讯行情 / 中证指数",
             "sourceUrl": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000832",
-            "numeric": 654.612467
+            "numeric": 573.442095
           },
           {
             "label": "最新领涨",
-            "value": "金帝转债",
-            "change": "+6.37%",
+            "value": "圣晖转债",
+            "change": "+5.43%",
             "direction": "up",
             "note": "最新收盘涨幅居前",
             "source": "新浪财经 / 上交所",
             "sourceUrl": "https://bond.sse.com.cn/",
-            "numeric": 6.37
+            "numeric": 5.431
           },
           {
             "label": "最新领跌",
-            "value": "宏图转债",
-            "change": "−12.86%",
+            "value": "珂玛转债",
+            "change": "−13.18%",
             "direction": "down",
             "note": "最新收盘跌幅居前",
             "source": "新浪财经 / 上交所",
             "sourceUrl": "https://bond.sse.com.cn/",
-            "numeric": -12.86
+            "numeric": -13.179
           }
         ],
         "interview": {
-          "short": "本周中证转债指数变化−1.75%。转债同时具有股性和债性，指数上涨可能来自正股、估值或两者共同推动。分析时还要看成交额、领涨品种和转股溢价率；若成交放大且领涨扩散，行情持续性通常更好。",
+          "short": "本周中证转债指数变化−3.12%。转债同时具有股性和债性，指数上涨可能来自正股、估值或两者共同推动。分析时还要看成交额、领涨品种和转股溢价率；若成交放大且领涨扩散，行情持续性通常更好。",
           "logic": [
             {
               "label": "正股",
@@ -540,34 +540,34 @@
   },
   "month": {
     "label": "本月",
-    "range": "12月01日—12月24日",
-    "asOf": "2026-12-24",
+    "range": "12月01日—12月25日",
+    "asOf": "2026-12-25",
     "verified": true,
     "markets": {
       "overview": {
         "title": "本月固收总览",
-        "commentary": "本月中国10年国债收益率变化−2.59 BP，美国10年期变化−2.00 BP，中证转债指数变化−4.31%。核心是区分国内资金与基本面、海外通胀与政策，以及风险偏好对转债和商品的影响。",
+        "commentary": "本月中国10年国债收益率变化−1.29 BP，美国10年期变化−2.00 BP，中证转债指数变化−5.64%。核心是区分国内资金与基本面、海外通胀与政策，以及风险偏好对转债和商品的影响。",
         "watch": "国内资金和政府债供给、美国通胀与政策路径、转债成交和商品风险溢价。",
         "metrics": [
           {
             "label": "中国10年国债",
-            "value": "1.5367%",
-            "change": "−2.59 BP",
+            "value": "1.5497%",
+            "change": "−1.29 BP",
             "direction": "up",
             "note": "本月首尾交易日比较",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 1.5367
+            "numeric": 1.5497
           },
           {
             "label": "中证转债指数",
-            "value": "417.92",
-            "change": "−4.31%",
+            "value": "412.09",
+            "change": "−5.64%",
             "direction": "down",
             "note": "本月首尾交易日比较",
             "source": "中证指数 / 东方财富",
             "sourceUrl": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000832",
-            "numeric": 417.92
+            "numeric": 412.09
           },
           {
             "label": "美国10年国债",
@@ -591,7 +591,7 @@
           }
         ],
         "interview": {
-          "short": "本月市场的核心是中外利率与风险资产表现并不完全同步。中国10年国债收益率变化−2.59 BP，美国10年期变化−2.00 BP，中证转债指数变化−4.31%。因此回答面试问题时，我会先区分国内资金与基本面，再讨论海外通胀和政策，最后落到转债及商品的风险偏好。",
+          "short": "本月市场的核心是中外利率与风险资产表现并不完全同步。中国10年国债收益率变化−1.29 BP，美国10年期变化−2.00 BP，中证转债指数变化−5.64%。因此回答面试问题时，我会先区分国内资金与基本面，再讨论海外通胀和政策，最后落到转债及商品的风险偏好。",
           "logic": [
             {
               "label": "国内债市",
@@ -637,28 +637,28 @@
       },
       "rates": {
         "title": "本月中国利率债",
-        "commentary": "本月10年国债收益率变化−2.59 BP、30年变化−9.91 BP，隔夜Shibor变化−4.70 BP。债市方向与资金面需要结合判断。",
+        "commentary": "本月10年国债收益率变化−1.29 BP、30年变化−8.58 BP，隔夜Shibor变化−4.70 BP。债市方向与资金面需要结合判断。",
         "watch": "公开市场操作、政府债发行、资金价格和超长端期限溢价。",
         "metrics": [
           {
             "label": "10年国债收益率",
-            "value": "1.5367%",
-            "change": "−2.59 BP",
+            "value": "1.5497%",
+            "change": "−1.29 BP",
             "direction": "up",
             "note": "首尾交易日比较",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 1.5367
+            "numeric": 1.5497
           },
           {
             "label": "30年国债收益率",
-            "value": "1.9480%",
-            "change": "−9.91 BP",
+            "value": "1.9613%",
+            "change": "−8.58 BP",
             "direction": "up",
             "note": "首尾交易日比较",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 1.948
+            "numeric": 1.9613
           },
           {
             "label": "隔夜 Shibor",
@@ -672,17 +672,17 @@
           },
           {
             "label": "30年—10年利差",
-            "value": "41.13 BP",
+            "value": "41.16 BP",
             "change": "最新曲线",
             "direction": "flat",
             "note": "衡量超长端相对10年期的期限补偿",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 41.13
+            "numeric": 41.16
           }
         ],
         "interview": {
-          "short": "本月中国10年国债收益率变化−2.59 BP。我的判断重点不只看涨跌，还要看资金价格和曲线形态：资金宽松会支撑短端，增长与供给预期影响长端。当前更适合结合绝对点位判断配置价值，而不是只根据单日方向追涨杀跌。",
+          "short": "本月中国10年国债收益率变化−1.29 BP。我的判断重点不只看涨跌，还要看资金价格和曲线形态：资金宽松会支撑短端，增长与供给预期影响长端。当前更适合结合绝对点位判断配置价值，而不是只根据单日方向追涨杀跌。",
           "logic": [
             {
               "label": "基本面",
@@ -723,48 +723,48 @@
       },
       "credit": {
         "title": "本月中国信用债",
-        "commentary": "本月AAA中票3年信用利差最新约51.9BP。低利差下应重视票息保护、主体筛选和流动性。",
+        "commentary": "本月AAA中票3年信用利差最新约50.2BP。低利差下应重视票息保护、主体筛选和流动性。",
         "watch": "信用利差、季末理财行为、净融资和弱主体负面事件。",
         "metrics": [
           {
             "label": "AAA中票1年利差",
-            "value": "40.1 BP",
+            "value": "39.2 BP",
             "change": "较同期限国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 40.08
+            "numeric": 39.23
           },
           {
             "label": "AAA中票3年利差",
-            "value": "51.9 BP",
+            "value": "50.2 BP",
             "change": "较同期限国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 51.92
+            "numeric": 50.17
           },
           {
             "label": "AAA中票5年利差",
-            "value": "45.5 BP",
+            "value": "44.3 BP",
             "change": "较同期限国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 45.54
+            "numeric": 44.31
           },
           {
             "label": "AAA银行债5年利差",
-            "value": "30.7 BP",
+            "value": "30.4 BP",
             "change": "较5年国债",
             "direction": "flat",
             "note": "公开曲线代理",
             "source": "中国债券信息网",
             "sourceUrl": "https://yield.chinabond.com.cn/",
-            "numeric": 30.73
+            "numeric": 30.44
           }
         ],
         "interview": {
@@ -809,52 +809,52 @@
       },
       "convertible": {
         "title": "本月可转债",
-        "commentary": "本月中证转债指数变化−4.31%，最新成交额654.6亿元。指数之外仍需观察领涨扩散、估值和条款。",
+        "commentary": "本月中证转债指数变化−5.64%，最新成交额573.4亿元。指数之外仍需观察领涨扩散、估值和条款。",
         "watch": "正股风格、成交额、转股溢价率和强赎密度。",
         "metrics": [
           {
             "label": "中证转债指数",
-            "value": "417.92",
-            "change": "−4.31%",
+            "value": "412.09",
+            "change": "−5.64%",
             "direction": "down",
             "note": "首尾交易日比较",
             "source": "中证指数 / 东方财富",
             "sourceUrl": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000832",
-            "numeric": 417.92
+            "numeric": 412.09
           },
           {
             "label": "最新成交额",
-            "value": "654.6亿元",
+            "value": "573.4亿元",
             "change": "指数口径",
             "direction": "flat",
             "note": "观察市场活跃度",
             "source": "腾讯行情 / 中证指数",
             "sourceUrl": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000832",
-            "numeric": 654.612467
+            "numeric": 573.442095
           },
           {
             "label": "最新领涨",
-            "value": "金帝转债",
-            "change": "+6.37%",
+            "value": "圣晖转债",
+            "change": "+5.43%",
             "direction": "up",
             "note": "最新收盘涨幅居前",
             "source": "新浪财经 / 上交所",
             "sourceUrl": "https://bond.sse.com.cn/",
-            "numeric": 6.37
+            "numeric": 5.431
           },
           {
             "label": "最新领跌",
-            "value": "宏图转债",
-            "change": "−12.86%",
+            "value": "珂玛转债",
+            "change": "−13.18%",
             "direction": "down",
             "note": "最新收盘跌幅居前",
             "source": "新浪财经 / 上交所",
             "sourceUrl": "https://bond.sse.com.cn/",
-            "numeric": -12.86
+            "numeric": -13.179
           }
         ],
         "interview": {
-          "short": "本月中证转债指数变化−4.31%。转债同时具有股性和债性，指数上涨可能来自正股、估值或两者共同推动。分析时还要看成交额、领涨品种和转股溢价率；若成交放大且领涨扩散，行情持续性通常更好。",
+          "short": "本月中证转债指数变化−5.64%。转债同时具有股性和债性，指数上涨可能来自正股、估值或两者共同推动。分析时还要看成交额、领涨品种和转股溢价率；若成交放大且领涨扩散，行情持续性通常更好。",
           "logic": [
             {
               "label": "正股",
